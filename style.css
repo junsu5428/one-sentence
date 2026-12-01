@@ -328,9 +328,9 @@ html.fx .on .fan > *, html.fx .on.fan > * { transform: none; }
 .process b { font-family: var(--font-head); font-weight: 400; font-size: var(--size-h3); }
 
 /* ── PROCESS 동선: 선 하나가 그려지며 단계가 차례로 켜짐 · 단계마다 "문장이 포스터 · 카드가 되기까지" 그림 ── */
-.route { list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 clamp(12px, 2vw, 28px); }
+.route { list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(5, 1fr); --route-gap: clamp(12px, 2vw, 28px); gap: 0 var(--route-gap); }
 .route::before, .route::after {
-  content: ""; position: absolute; left: 8px; right: calc(20% - 8px); top: 7px; height: 2px;
+  content: ""; position: absolute; left: 8px; right: calc((100% - 4 * var(--route-gap)) / 5 - 8px); /* 칸 사이 간격까지 빼서 선 끝 = 마지막 점 가운데 */ top: 7px; height: 2px;
   background: var(--color-line);
 }
 .route::after { background: var(--color-ink); transform: scaleX(0); transform-origin: left center; transition: transform 2.2s cubic-bezier(.4, 0, .2, 1) .1s; }
