@@ -14,10 +14,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/MaruBuri-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400&text=%E5%A4%9A%E8%A8%80%E8%80%85&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="tokens.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tokens.css?v=1201c">
+<link rel="stylesheet" href="style.css?v=1201c">
 <script>
   // 첫 화면 연출(말이 쏟아졌다가 한 문장만 남음) — 이번 방문에 처음 · 움직임 줄이기 꺼짐일 때만
   (function () {
@@ -34,7 +33,7 @@
 
 <header class="gnb">
   <div class="wrap">
-    <a class="home" href="index.html" aria-current="page">박준수<span class="home-alias" title="다언자 — 말 많은 사람">- 多言者</span></a>
+    <a class="home" href="index.html" aria-current="page">박준수</a>
     <nav aria-label="주 메뉴">
       <a href="#work"><span>WORK</span></a>
       <a href="#services"><span>SERVICES</span></a>
@@ -141,7 +140,7 @@
         <h2>한 전시에 필요한 세 가지를, 같은 문장과 같은 색으로.</h2>
       </div>
       <div class="services">
-        <div class="service p-card">
+        <div class="service p-card" style="--i:0">
           <span class="no">01</span>
           <figure class="thumb"><img src="assets/svc_cards.jpg" width="960" height="600" loading="lazy" alt="단절 인스타 카드 세 장 — 회색 바탕에 분홍 핵심어"></figure>
           <h3>인스타 카드뉴스</h3>
@@ -149,7 +148,7 @@
           <span class="get">피드용 카드 이미지</span>
           <a class="ex" href="work-01.html">예: 01 단절 보기 →</a>
         </div>
-        <div class="service p-poster">
+        <div class="service p-poster" style="--i:1">
           <span class="no">02</span>
           <figure class="thumb contain"><img src="assets/w02_04.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 04 — '웃어서'만 크게 세운 포스터"></figure>
           <h3>포스터</h3>
@@ -157,7 +156,7 @@
           <span class="get">인쇄용 · 게시용 파일</span>
           <a class="ex" href="work-02.html">예: 02 말타이포 포스터 보기 →</a>
         </div>
-        <div class="service p-film">
+        <div class="service p-film" style="--i:2">
           <span class="no">03</span>
           <figure class="thumb"><img src="assets/w03_still_4.jpg" width="1280" height="720" loading="lazy" alt="13주 홍보 영상의 질문 카드 장면 — Q. 친구들이 보는 나는?"></figure>
           <h3>짧은 홍보 영상</h3>
@@ -236,6 +235,6 @@
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="main.js?v=1201c"></script>
 </body>
 </html>

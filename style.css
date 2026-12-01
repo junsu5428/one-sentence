@@ -630,5 +630,14 @@ html.fx .weeks-after.reveal { transition-delay: 3.4s; }
   html.fx .weeklines li, html.fx .weeklines .wl, html.fx .weeklines .wl::after { transition: none !important; }
 }
 
-/* 메뉴 왼쪽 위 이름 옆 별칭 — 多言者(말 많은 사람). 밑줄은 이름에만 */
-.home-alias { display: inline-block; margin-left: .5em; font-family: var(--font-hanja); font-size: var(--size-body); letter-spacing: .08em; color: var(--color-sub); text-decoration: none; }
+
+/* SERVICES 패널: 아래에서 위로 차례로 떠오르고(페이드 인) 화면을 벗어나면 다시 가라앉음(페이드 아웃) · 마우스 올리면 살짝 위로 */
+.service { transition: opacity .7s ease, transform .7s cubic-bezier(.2, .8, .2, 1), box-shadow .35s ease; }
+html.fx .service { opacity: 0; transform: translateY(48px); transition-delay: calc(var(--i, 0) * .14s); }
+html.fx .service.on { opacity: 1; transform: none; }
+html.fx .service.on:hover, .service:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 22px 36px -22px color-mix(in srgb, var(--color-ink) 55%, transparent);
+  transition-delay: 0s; transition-duration: .7s, .35s, .35s;
+}
+@media (prefers-reduced-motion: reduce) { html.fx .service { opacity: 1; transform: none; transition: none; } }

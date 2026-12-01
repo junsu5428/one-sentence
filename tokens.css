@@ -15,7 +15,6 @@
   /* 서체 2종 */
   --font-body: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
   --font-head: "MaruBuri", "Pretendard Variable", serif;
-  --font-hanja: "Noto Serif KR", "MaruBuri", serif;  /* 메뉴 이름 옆 多言者 세 글자만 (마루부리에 한자 없음) */
 
   /* 글자 크기 5단계 */
   --size-h1: clamp(30px, 4.4vw, 58px);   /* 첫 화면 문장 · 페이지 제목 */

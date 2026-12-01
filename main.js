@@ -157,6 +157,17 @@ window.addEventListener('load', stackFans);
   els.forEach(function (e) { io.observe(e); });
 })();
 
+// SERVICES 패널: 화면에 들어오면 떠오르고, 벗어나면 다시 가라앉음 (오갈 때마다)
+(function () {
+  var els = document.querySelectorAll('.service');
+  if (!els.length) return;
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('on'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { e.target.classList.toggle('on', e.isIntersecting); });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (e) { io.observe(e); });
+})();
+
 // 03 상세: 질문 카드 표지를 누르면 영상 재생
 document.querySelectorAll('.player').forEach(function (pl) {
   var btn = pl.querySelector('.cover'), v = pl.querySelector('video');
