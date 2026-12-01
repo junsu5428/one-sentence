@@ -1,0 +1,35 @@
+/* tokens.css — 04_DESIGN.md와 1:1. 색 · 글자 · 간격은 여기서만 정하고, 모든 HTML과 style.css는 변수만 쓴다.
+   색 6개 이하 · 서체 3종 이하 · 글자 크기는 아래 단계 값만.
+   출발: Scout Graphics (https://scoutgraphics.com/) — 바탕 · 글자 · 선은 Scout 값, 강조는 단절의 분홍으로 바꿈 */
+:root {
+  /* 직접 정한 색 6개: 바탕 · 글자 · 선 · 강조 · 벽01 · 벽03 (나머지는 모두 이 6개를 섞어 씀) */
+  --color-bg: #F4F5F0;      /* 미색 벽 — Scout 바탕 (확인) */
+  --color-ink: #1A1A1A;     /* 글자 — Scout 본문 (확인) */
+  --color-sub: color-mix(in srgb, var(--color-ink) 64%, var(--color-bg)); /* 보조 글자 — 새 색을 만들지 않고 글자색과 바탕색을 섞음 (Scout 회색 선 자리) */
+  --color-line: #CFC6BD;    /* 선 · 액자 테두리 — Scout 연한 갈회색 (확인) */
+  --color-accent: #CF197A;  /* 강조 하나 — 단절 캠페인 분홍 (Scout 금색에서 바꿈) */
+  --color-wall-1: #C2D0D4;  /* 전시실 벽 01 — 단절 인스타 카드 바탕 회청색 (5번째 색) */
+  --color-wall-3: #5B837B;  /* 전시실 벽 03 — 13주 영상 질문 카드 바탕 청록 (6번째 색) */
+  /* 전시실 벽 02 = 글자색(먹색) 그대로 · 03은 청록을 미색에 섞어 씀 */
+
+  /* 서체 2종 */
+  --font-body: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
+  --font-head: "MaruBuri", "Pretendard Variable", serif;
+
+  /* 글자 크기 5단계 */
+  --size-h1: clamp(30px, 4.4vw, 58px);   /* 첫 화면 문장 · 페이지 제목 */
+  --size-h2: clamp(24px, 3vw, 38px);     /* 구역 제목 · 기준 한 줄 */
+  --size-h3: 21px;                       /* 작업 이름 · 서비스 이름 */
+  --size-body: 17px;                     /* 본문 (폰에서도 16px 이상) */
+  --size-small: 14px;                    /* 번호 · 분야 라벨 · 출처만 */
+
+  --leading-body: 1.7;      /* 한글 본문 행간 1.5 이상 */
+  --leading-head: 1.4;
+  --tracking-body: -0.01em; /* 한글 본문 자간 -0.02em 이상 */
+
+  /* 간격 */
+  --space-section: clamp(88px, 12vw, 160px); /* Scout 구역 위아래 120~180px */
+  --space-item: 24px;
+  --gutter: clamp(16px, 5vw, 64px);
+  --max-width: 1200px;
+}
