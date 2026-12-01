@@ -661,3 +661,11 @@ html.fx .service.on:hover, .service:hover {
   transition-delay: 0s; transition-duration: .7s, .35s, .35s;
 }
 @media (prefers-reduced-motion: reduce) { html.fx .service { opacity: 1; transform: none; transition: none; } }
+
+/* 첫 화면: 맡길 수 있는 일 세 칸 (작게 · SERVICES 패널과 같은 벽 색) — 친구 30초 테스트에서 '무엇을 맡기는지'가 안 읽혀서 추가 */
+.hero-jobs { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.hero-jobs li { font-size: var(--size-small); letter-spacing: .02em; line-height: 1; padding: 7px 12px; }
+.hero-jobs .j-card { background: var(--color-wall-1); color: var(--color-ink); }
+.hero-jobs .j-poster { background: var(--color-ink); color: var(--color-bg); }
+.hero-jobs .j-film { background: color-mix(in srgb, var(--color-wall-3) 62%, var(--color-bg)); color: var(--color-ink); }
+.hero-jobs + .hero-act { margin-top: 22px; }
