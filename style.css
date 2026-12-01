@@ -556,7 +556,7 @@ html.intro .hero.done .hero-video { opacity: 1; }
 /* 첫 화면 영상 축소 — 화면 가득(사진이 너무 크게)에서 글자 뒤 가운데에 작게, 가장자리는 미색에 녹임 (눈이 한 곳에 머물게) */
 @media (min-width: 821px) {
   .hero-video {
-    inset: auto; left: 50%; top: 50%; width: 60%; height: auto; aspect-ratio: 16 / 9;
+    inset: auto; left: 50%; top: 50%; width: 48%; height: auto; aspect-ratio: 16 / 9;
     transform: translate(-50%, -50%);
     -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, black 55%, transparent 100%);
     mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, black 55%, transparent 100%);
