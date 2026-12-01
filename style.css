@@ -629,3 +629,6 @@ html.fx .weeks-after.reveal { transition-delay: 3.4s; }
 @media (prefers-reduced-motion: reduce) {
   html.fx .weeklines li, html.fx .weeklines .wl, html.fx .weeklines .wl::after { transition: none !important; }
 }
+
+/* 메뉴 왼쪽 위 이름 옆 별칭 — 多言者(말 많은 사람). 밑줄은 이름에만 */
+.home-alias { display: inline-block; margin-left: .5em; font-family: var(--font-hanja); font-size: var(--size-body); letter-spacing: .08em; color: var(--color-sub); text-decoration: none; }
