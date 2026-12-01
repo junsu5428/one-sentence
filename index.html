@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>박준수 · 작은 전시 · 공연 포스터 · SNS 카드 디자이너</title>
-<meta name="description" content="작은 전시 · 공연의 포스터와 SNS 카드를, 한 문장과 강조색 하나로 묶습니다.">
+<title>박준수 · 작은 브랜드 · 전시 디자이너</title>
+<meta name="description" content="작은 브랜드 · 전시의 많은 말을, 한 문장과 강조색 하나로 묶습니다. 포스터 · 인스타 카드 · 캐릭터 · 패키지 · 짧은 홍보 영상.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="박준수 · 포스터와 SNS 카드를 한 문장 · 한 색으로">
-<meta property="og:description" content="작은 전시 · 공연의 포스터와 SNS 카드를, 한 문장과 강조색 하나로 묶습니다.">
+<meta property="og:title" content="박준수 · 많은 말을 한 문장과 강조색 하나로">
+<meta property="og:description" content="작은 브랜드 · 전시의 많은 말을, 한 문장과 강조색 하나로 묶습니다.">
 <meta property="og:image" content="https://one-sentence-indol.vercel.app/assets/og.jpg">
 <meta property="og:url" content="https://one-sentence-indol.vercel.app/">
 <meta property="og:image:width" content="1200">
@@ -15,10 +15,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/MaruBuri-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="tokens.css?v=1201f">
-<link rel="stylesheet" href="style.css?v=1201f">
+<link rel="stylesheet" href="tokens.css?v=1202b">
+<link rel="stylesheet" href="style.css?v=1202b">
 <script>
-  // 첫 화면 연출(말이 쏟아졌다가 한 문장만 남음) — 이번 방문에 처음 · 움직임 줄이기 꺼짐일 때만
+  // 첫 화면 연출(질문 → 작업에서 다룬 말이 쏟아졌다가 → 한 문장만 남음) — 움직임 줄이기 꺼짐 · 주소에 #이 없을 때만
   (function () {
     try {
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -35,44 +35,55 @@
   <div class="wrap">
     <a class="home" href="index.html" aria-current="page">박준수</a>
     <nav aria-label="주 메뉴">
-      <a href="#work"><span>WORK</span></a>
+      <div class="nav-work">
+        <a href="#work"><span>WORK</span></a>
+        <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-work"><span class="sr">작업 목록 열기</span></button>
+        <ul class="subnav" id="sub-work" aria-label="작업 목록">
+          <li><a href="work-01.html"><b>01</b>단절</a></li>
+          <li><a href="work-02.html"><b>02</b>말타이포 포스터</a></li>
+          <li><a href="work-03.html"><b>03</b>뚝딱메이커</a></li>
+          <li><a href="work-04.html"><b>04</b>마눌루 — 치포 · 포페</a></li>
+          <li><a href="work-05.html"><b>05</b>롤렉스 × 코카콜라</a></li>
+          <li><a href="work-06.html"><b>06</b>뚝딱메이커 홍보 영상</a></li>
+        </ul>
+      </div>
       <a href="#services"><span>SERVICES</span></a>
-      <a href="about.html"><span>ABOUT</span></a>
+      <a href="#about"><span>ABOUT</span></a>
       <a href="#contact"><span>CONTACT</span></a>
     </nav>
   </div>
 </header>
 
 <main>
-  <!-- HERO: 13주 영상(글자 없는 판) 위에 미색 막 -->
+  <!-- HERO: 뚝딱메이커 30초 홍보 영상(소리 없음) 위에 미색 막 -->
   <section class="hero" aria-label="소개">
     <video class="hero-video" data-bg muted loop playsinline preload="auto" aria-hidden="true"
-      poster="assets/video/hero_poster.jpg"
-      data-wide="assets/video/hero_16x9.mp4" data-tall="assets/video/hero_4x5.mp4"></video>
+      poster="assets/video/ttuk_poster.jpg"
+      data-wide="assets/video/ttuk_16x9.mp4" data-tall="assets/video/ttuk_4x5.mp4"></video>
     <div class="chatter" aria-hidden="true"></div>
     <div class="wrap">
-      <p class="hero-who"><strong>박준수</strong><span>작은 전시 · 공연 포스터 · SNS 카드 디자이너</span></p>
+      <p class="hero-who"><strong>박준수</strong><span>작은 브랜드 · 전시 디자이너</span></p>
       <p class="hero-lead">많은 말 중에, 한 문장만 남깁니다.</p>
-      <h1>작은 전시 · 공연의 포스터와 SNS 카드를, 한 문장과 <span class="accent">강조색 하나</span>로 묶습니다.</h1>
-      <ul class="hero-jobs" aria-label="맡길 수 있는 일"><li class="j-card">인스타 카드뉴스</li><li class="j-poster">포스터</li><li class="j-film">짧은 홍보 영상</li></ul>
+      <h1>작은 브랜드 · 전시의 많은 말을, <span class="nb">한 문장과</span> <span class="accent">강조색 하나</span>로 묶습니다.</h1>
+      <ul class="hero-jobs" aria-label="맡길 수 있는 일"><li class="j-card">인스타 카드뉴스</li><li class="j-poster">포스터</li><li class="j-char">캐릭터 · 패키지</li><li class="j-film">짧은 홍보 영상</li></ul>
       <div class="hero-act">
-        <a class="btn" href="mailto:junsu654@naver.com?subject=%5B%EC%9E%91%EC%97%85%20%EB%AC%B8%EC%9D%98%5D%20%EC%9D%B4%EB%A6%84%20%C2%B7%20%EB%A7%A1%EA%B8%B0%EA%B3%A0%20%EC%8B%B6%EC%9D%80%20%EC%9D%BC">작업 문의하기</a>
+        <a class="btn" href="mailto:junsu654@naver.com?subject=%5B%EC%9E%91%EC%97%85%20%EC%9D%98%EB%A2%B0%5D%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%C2%B7%20%EC%A0%84%EC%8B%9C%20%EC%9D%B4%EB%A6%84&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EB%B0%95%EC%A4%80%EC%88%98%20%EB%8B%98.%0D%0A%0D%0A1.%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%C2%B7%20%EC%A0%84%EC%8B%9C%20%EC%9D%B4%EB%A6%84%3A%0D%0A2.%20%ED%95%84%EC%9A%94%ED%95%9C%20%EA%B2%B0%EA%B3%BC%EB%AC%BC%20(%ED%8F%AC%EC%8A%A4%ED%84%B0%20%C2%B7%20%EC%B9%B4%EB%93%9C%20%C2%B7%20%EC%BA%90%EB%A6%AD%ED%84%B0%20%C2%B7%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%C2%B7%20%EC%98%81%EC%83%81)%3A%0D%0A3.%20%EB%A7%88%EA%B0%90%20%EC%9D%BC%EC%A0%95%3A%0D%0A4.%20%EC%98%88%EC%82%B0%20%EB%B2%94%EC%9C%84%20(%EB%AA%A8%EB%A5%B4%EB%A9%B4%20%EB%B9%84%EC%9B%8C%20%EB%91%90%EC%85%94%EB%8F%84%20%EB%90%A9%EB%8B%88%EB%8B%A4)%3A%0D%0A%0D%0A%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%9D%80%20%EB%A7%90%20(%EA%B8%B8%EC%96%B4%EB%8F%84%20%EA%B4%9C%EC%B0%AE%EC%8A%B5%EB%8B%88%EB%8B%A4)%3A%0D%0A">작업 의뢰하기</a>
         <span class="hero-note">상시 연락 가능</span>
       </div>
     </div>
-    <a class="hero-scroll" href="#work">작업 보기 ↓</a>
+    <a class="hero-scroll" href="#work">작업 6건 보기 ↓</a>
   </section>
 
-  <!-- WORK: 한 줄에 한 점씩 -->
+  <!-- WORK: 한 줄에 한 점씩 · 작업마다 벽 색(data-wall) -->
   <section class="section" id="work">
     <div class="wrap">
       <div class="section-head">
-        <span class="label">Work · 3</span>
-        <h2>포스터 한 장, 카드 한 세트, 영상 한 편을 걸었습니다.</h2>
+        <span class="label">Work · 6</span>
+        <h2>여섯 작업, 저마다 한 문장과 한 색으로 묶었습니다.</h2>
       </div>
 
       <div class="wall">
-        <a class="piece" href="work-01.html">
+        <a class="piece" href="work-01.html" id="w01" data-wall="1">
           <div class="piece-frame">
             <div class="screens">
               <img src="assets/w01_insta.jpg" width="1800" height="1274" loading="lazy"
@@ -86,13 +97,13 @@
           </div>
           <div class="caption">
             <span class="no">01</span><h3>단절 — Painted Life, Faded Life</h3>
-            <span class="meta">포스터 · 인스타 카드뉴스 · 로고 · 스티커 · 2026 · 개인 작업</span>
+            <span class="meta">캠페인 · 포스터 · 인스타 카드뉴스 · 로고 · 2026 · 1학기 아이덴티티실무기초 과제</span>
             <p class="why">SNS 과의존 캠페인. 길 위 포스터와 피드 카드가 한 캠페인으로 읽히도록, 문장 하나와 분홍 한 색으로 묶었습니다.</p>
             <span class="go">자세히 보기 →</span>
           </div>
         </a>
 
-        <a class="piece wide" href="work-02.html">
+        <a class="piece wide" href="work-02.html" id="w02" data-wall="2">
           <div class="piece-frame series fan">
             <img src="assets/w02_01.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 01 — 러시아어 문장을 크게 세운 회색 포스터">
             <img src="assets/w02_02.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 02 — 왼쪽 위의 큰 X 한 글자">
@@ -102,30 +113,75 @@
           </div>
           <div class="caption">
             <span class="no">02</span><h3>말타이포 포스터 다섯 장</h3>
-            <span class="meta">포스터 · 2026 · 수업 과제</span>
+            <span class="meta">포스터 · 2026 · 2학기 SNS소셜미디어디자인실무응용 과제</span>
             <p class="why">같은 판 · 같은 서체 안에서, 장마다 가장 크게 들려야 할 말 하나만 세웠습니다.</p>
             <span class="go">자세히 보기 →</span>
           </div>
         </a>
 
-        <a class="piece" href="work-03.html">
+        <a class="piece" href="work-03.html" id="w03" data-wall="3">
           <div class="piece-frame">
-            <div class="qcard top">
-              <img src="assets/w03_card_top.jpg" width="1600" height="900" loading="lazy" alt="30초 홍보 영상의 질문 카드 — 청록 바탕 위 줄 노트 카드에 'Q. 친구들이 보는 나는?'이 써지고, 아래로 직접 찍은 내 사진 다섯 장이 펼쳐짐">
-              <div class="qcard-box" aria-hidden="true"><div class="qcard-qt" data-write>친구들이<br>보는 나는?</div></div>
-              <div class="prints">
-                <figure class="print" style="--i:0; --x:11%; --y:57%; --r:-7deg; --dx:193.8%"><img src="assets/w03_me1.jpg" width="440" height="550" loading="lazy" alt="2020.10 — 군복 모자를 쓴 셀카"><figcaption>2020.10</figcaption></figure>
-                <figure class="print" style="--i:1; --x:26.5%; --y:61.5%; --r:5deg; --dx:96.9%"><img src="assets/w03_me2.jpg" width="440" height="550" loading="lazy" alt="2021 — 마스크를 쓴 셀카"><figcaption>2021</figcaption></figure>
-                <figure class="print" style="--i:2; --x:42%; --y:55%; --r:-3deg; --dx:0%"><img src="assets/w03_me3.jpg" width="440" height="550" loading="lazy" alt="2024.02 — 고기를 굽는 인스탁스 사진"><figcaption>2024.02</figcaption></figure>
-                <figure class="print" style="--i:3; --x:57.5%; --y:60.5%; --r:6deg; --dx:-96.9%"><img src="assets/w03_me4.jpg" width="440" height="550" loading="lazy" alt="2025.04 — 타워 앞에 선 뒷모습"><figcaption>2025.04</figcaption></figure>
-                <figure class="print" style="--i:4; --x:73%; --y:56.5%; --r:-5deg; --dx:-193.8%"><img src="assets/w03_me5.jpg" width="440" height="550" loading="lazy" alt="2025.06 — 카페에서 브이를 한 사진"><figcaption>2025.06</figcaption></figure>
-              </div>
+            <div class="stamped">
+              <img src="assets/w03_board.jpg" width="1600" height="900" loading="lazy"
+                alt="뚝딱메이커 버스 교구 소개 — 뚜껑을 열면 횡단보도 판과 캐릭터 블록이 들어 있고, '밀며 배우는 버스 놀이' '버스 안에 쏙! 수납 공간' '꺼내고 넣으며 정리 습관' '캐릭터와 함께하는 역할놀이'">
+              <img class="stamp" src="assets/w03_logo.png" width="400" height="400" loading="lazy" alt="">
             </div>
           </div>
           <div class="caption">
-            <span class="no">03</span><h3>30초 홍보 영상 — '말이 좀 많습니다'</h3>
-            <span class="meta">짧은 홍보 영상 · 4:5 / 16:9 · 2026 · 수업 과제</span>
-            <p class="why">소리 없이 자동 재생돼도 자막만으로 읽히도록, 질문 카드 네 장과 짧은 답으로 30초를 짰습니다.</p>
+            <span class="no">03</span><h3>뚝딱메이커 — 몸으로 익히는 교통안전</h3>
+            <span class="meta">브랜드 · 캐릭터 · 교구 · 굿즈 · 인스타 피드 · 2026 · 1학기 SNS소셜미디어실무기초 · 웹디자인실무기초 과제</span>
+            <p class="why">영유아 교통안전 장난감 브랜드. 교구 · 굿즈 · 피드에 흩어진 말을 "말로 주입하는 안전이 아니라, 몸으로 익히는 안전" 한 문장으로 묶었습니다.</p>
+            <span class="go">자세히 보기 →</span>
+          </div>
+        </a>
+
+        <a class="piece wide" href="work-04.html" id="w04" data-wall="2">
+          <div class="piece-frame">
+            <div class="sheet" role="img" aria-label="마눌루 이모티콘 10종 — 앞발 들기, 꼬리 끝에 발 모으기, 턱 괴고 쉬기, 빼꼼, 찰싹, 발라당, 뒷모습, 에휴, 뭐지, 뭘봐">
+              <img style="--i:0" src="assets/w04_01.png" width="520" height="468" loading="lazy" alt="">
+              <img style="--i:1" src="assets/w04_02.png" width="520" height="468" loading="lazy" alt="">
+              <img style="--i:2" src="assets/w04_03.png" width="520" height="346" loading="lazy" alt="">
+              <img style="--i:3" src="assets/w04_04.png" width="520" height="540" loading="lazy" alt="">
+              <img style="--i:4" src="assets/w04_05.png" width="520" height="434" loading="lazy" alt="">
+              <img style="--i:5" src="assets/w04_06.png" width="520" height="468" loading="lazy" alt="">
+              <img style="--i:6" src="assets/w04_07.png" width="520" height="566" loading="lazy" alt="">
+              <img style="--i:7" src="assets/w04_08.png" width="520" height="468" loading="lazy" alt="">
+              <img style="--i:8" src="assets/w04_09.png" width="520" height="468" loading="lazy" alt="">
+              <img style="--i:9" src="assets/w04_10.png" width="520" height="474" loading="lazy" alt="">
+            </div>
+          </div>
+          <div class="caption">
+            <span class="no">04</span><h3>마눌루 — 치포 · 포페</h3>
+            <span class="meta">캐릭터 · 이모티콘 10종 · 굿즈 콘셉트 · 2026 · 2학기 디자인포트폴리오운용 과제</span>
+            <p class="why">마눌고양이 두 마리 캐릭터. 표정 열 가지가 흩어지지 않도록 "늘 활짝 웃지 않아도 괜찮습니다" 한 문장과 오렌지브라운 한 색으로 묶었습니다.</p>
+            <span class="go">자세히 보기 →</span>
+          </div>
+        </a>
+
+        <a class="piece" href="work-05.html" id="w05" data-wall="1">
+          <div class="piece-frame">
+            <img src="assets/w05_store.jpg" width="1600" height="900" loading="lazy"
+              alt="백화점 매장의 진열대. 위 간판 'ROLEX with Coca-Cola · 함께하는 순간, 특별한 한 모금', 아래 ORIGINAL 빨강 · LIME 초록 · ZERO SUGAR 검정 캔">
+          </div>
+          <div class="caption">
+            <span class="no">05</span><h3>롤렉스 × 코카콜라 — 가상 콜라보 패키지</h3>
+            <span class="meta">패키지 · POP · 2026 · 2학기 패키지팝디자인실무응용 과제 · 실제 브랜드와 관계없음</span>
+            <p class="why">시계와 콜라, 말이 다른 두 브랜드를 "함께하는 순간, 특별한 한 모금" 한 줄과 캔 세 가지 색으로 한 진열대에 세웠습니다.</p>
+            <span class="go">자세히 보기 →</span>
+          </div>
+        </a>
+
+        <a class="piece" href="work-06.html" id="w06" data-wall="3">
+          <div class="piece-frame">
+            <video class="vid" muted loop playsinline preload="metadata" width="1280" height="720"
+              poster="assets/w06_still_bus.jpg"
+              data-wide="assets/video/ttuk_16x9.mp4" data-tall="assets/video/ttuk_4x5.mp4"
+              aria-label="뚝딱메이커 30초 홍보 영상 미리보기 (소리 없음)"></video>
+          </div>
+          <div class="caption">
+            <span class="no">06</span><h3>뚝딱메이커 30초 홍보 영상</h3>
+            <span class="meta">짧은 홍보 영상 · 30초 · 4:5 / 16:9 · 소리 없이 자막만 · 2026 · 03의 이어진 작업</span>
+            <p class="why">피드에서 소리 없이 넘겨 봐도 읽히도록, 장면마다 짧은 말 하나만 띄우고 마지막에 브랜드 한 문장을 남겼습니다.</p>
             <span class="go">자세히 보기 →</span>
           </div>
         </a>
@@ -138,14 +194,14 @@
     <div class="wrap">
       <div class="section-head">
         <span class="label">Services · 맡길 수 있는 일</span>
-        <h2>한 전시에 필요한 세 가지를, 같은 문장과 같은 색으로.</h2>
+        <h2>한 브랜드에 필요한 것을, 같은 문장과 같은 색으로.</h2>
       </div>
       <div class="services">
         <div class="service p-card" style="--i:0">
           <span class="no">01</span>
           <figure class="thumb"><img src="assets/svc_cards.jpg" width="960" height="600" loading="lazy" alt="단절 인스타 카드 세 장 — 회색 바탕에 분홍 핵심어"></figure>
           <h3>인스타 카드뉴스</h3>
-          <p>포스터와 같은 문장, 같은 강조색으로 이어지는 카드 세트. 피드에서 봐도 같은 전시로 읽힙니다.</p>
+          <p>포스터와 같은 문장, 같은 강조색으로 이어지는 카드 세트. 피드에서 봐도 같은 브랜드로 읽힙니다.</p>
           <span class="get">피드용 카드 이미지</span>
           <a class="ex" href="work-01.html">예: 01 단절 보기 →</a>
         </div>
@@ -153,18 +209,66 @@
           <span class="no">02</span>
           <figure class="thumb contain"><img src="assets/w02_04.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 04 — '웃어서'만 크게 세운 포스터"></figure>
           <h3>포스터</h3>
-          <p>전시 · 공연 포스터 한 장. 가장 크게 들려야 할 한 문장을 먼저 정하고, 그 문장으로 화면을 세웁니다.</p>
+          <p>전시 · 행사 · 매장 포스터 한 장. 가장 크게 들려야 할 한 문장을 먼저 정하고, 그 문장으로 화면을 세웁니다.</p>
           <span class="get">인쇄용 · 게시용 파일</span>
           <a class="ex" href="work-02.html">예: 02 말타이포 포스터 보기 →</a>
         </div>
-        <div class="service p-film" style="--i:2">
+        <div class="service p-char" style="--i:2">
           <span class="no">03</span>
-          <figure class="thumb"><img src="assets/w03_still_4.jpg" width="1280" height="720" loading="lazy" alt="13주 홍보 영상의 질문 카드 장면 — Q. 친구들이 보는 나는?"></figure>
+          <figure class="thumb contain"><img src="assets/w04_06.png" width="520" height="468" loading="lazy" alt="마눌루 이모티콘 — 발라당 누운 마눌고양이"></figure>
+          <h3>캐릭터 · 패키지</h3>
+          <p>브랜드의 말을 대신해 줄 캐릭터와, 매대에서 한눈에 읽히는 패키지 · POP.</p>
+          <span class="get">캐릭터 시트 · 이모티콘 · 패키지 · POP</span>
+          <a class="ex" href="work-04.html">예: 04 마눌루 보기 →</a>
+          <a class="ex" href="work-05.html">예: 05 롤렉스 × 코카콜라 보기 →</a>
+        </div>
+        <div class="service p-film" style="--i:3">
+          <span class="no">04</span>
+          <figure class="thumb"><img src="assets/w06_still_end2.jpg" width="1280" height="720" loading="lazy" alt="뚝딱메이커 홍보 영상 끝 화면 — 연두 바탕에 '몸으로 익히는 안전'과 로고"></figure>
           <h3>짧은 홍보 영상</h3>
           <p>포스터 · 카드와 함께 올릴 30초 안팎의 영상. 소리 없이 봐도 자막으로 읽히게 만듭니다.</p>
           <span class="get">폰 4:5 · 가로 16:9</span>
-          <a class="ex" href="work-03.html">예: 03 홍보 영상 보기 →</a>
+          <a class="ex" href="work-06.html">예: 06 뚝딱메이커 영상 보기 →</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT: 맡기면 잘할까? — 말이 많은 사람이라 이 일을 잘합니다 -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">About · 일하는 방식</span>
+        <h2>말이 많은 사람이라, 이 일을 잘합니다.</h2>
+      </div>
+      <p class="about-intro reveal">저는 말이 많습니다. 그래서 남의 말도 끝까지 듣습니다. 작은 브랜드 · 전시 팀은 하고 싶은 말이 많은데, 포스터 한 장 · 카드 한 장에 다 들어가지 않습니다. 그 많은 말을 같이 듣고, 가장 크게 들려야 할 한 문장을 고르는 것이 제 일입니다.</p>
+      <ol class="ways">
+        <li class="way reveal" style="--i:0">
+          <span class="no">01</span>
+          <h3>많이 묻습니다</h3>
+          <p>처음 만나면 질문부터 드립니다. 누가 보는지, 무엇을 남기고 싶은지, 무엇은 빼도 되는지. 말이 많은 사람이라 묻는 것이 어렵지 않습니다.</p>
+        </li>
+        <li class="way reveal" style="--i:1">
+          <span class="no">02</span>
+          <h3>받아 적고, 한 문장을 고릅니다</h3>
+          <p>들은 말을 전부 적은 뒤 줄을 그어 가며 줄입니다. 뚝딱메이커는 이렇게 줄였습니다.</p>
+          <p class="cut"><s style="--i:0">밀며 배우는 버스 놀이</s> <s style="--i:1">버스 안에 쏙! 수납 공간</s> <s style="--i:2">꺼내고 넣으며 정리 습관</s> <b>몸으로 익히는 안전</b></p>
+        </li>
+        <li class="way reveal" style="--i:2">
+          <span class="no">03</span>
+          <h3>혼자 정하지 않습니다</h3>
+          <p>예전에 홍보 영상 일을 혼자 정해서 끝냈다가, 과장님께 크게 혼난 적이 있습니다. 그 뒤로는 문장 · 색 · 시안을 정할 때마다 먼저 보여 드리고 같이 정합니다.</p>
+        </li>
+      </ol>
+      <div class="about-more reveal">
+        <div class="about-tools">
+          <span class="label">쓰는 도구</span>
+          <ul class="tools"><li>일러스트레이터</li><li>포토샵</li><li>라이노 3D</li></ul>
+        </div>
+        <figure class="etc-one">
+          <img src="assets/etc_schokakola.jpg" width="1400" height="376" loading="lazy" alt="쇼카콜라 초콜릿 패키지 세 가지 맛 — 민트 · 밀크 & 다크 · 말차 원형 틴과 상자">
+          <figcaption><span class="label">그 밖의 작업</span> 쇼카콜라 패키지 리디자인<span class="sub">실제 브랜드 Scho-Ka-Kola를 다시 디자인한 비공식 과제 · 브랜드와 관계없음</span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -180,46 +284,52 @@
         <li class="step" style="--i:0">
           <span class="dot" aria-hidden="true"></span><span class="num">01</span>
           <div class="mini" aria-hidden="true"><div class="mi-memo"><i></i><i></i><i></i></div></div>
-          <b>문의</b><span>전시 이름 · 날짜 · 필요한 것을 메일로 보내 주세요. 아직 빈 메모여도 괜찮습니다.</span>
+          <b>의뢰</b><span>브랜드 · 전시 이름, 필요한 것, 마감을 메일로 보내 주세요. 아직 빈 메모여도 괜찮습니다.</span>
         </li>
         <li class="step" style="--i:1">
           <span class="dot" aria-hidden="true"></span><span class="num">02</span>
           <div class="mini" aria-hidden="true"><div class="mi-memo"><i class="s"></i><i></i><i></i></div><span class="mi-chip"></span></div>
-          <b>상담</b><span>가장 크게 들려야 할 한 문장과 강조색 하나를 같이 정합니다.</span>
+          <b>상담</b><span>많이 묻고 받아 적은 뒤, 가장 크게 들려야 할 한 문장과 강조색 하나를 같이 정합니다.</span>
         </li>
         <li class="step" style="--i:2">
           <span class="dot" aria-hidden="true"></span><span class="num">03</span>
           <div class="mini" aria-hidden="true"><div class="mi-poster"><i class="s"></i><i></i><i></i></div><div class="mi-card"><i class="s"></i><em></em></div></div>
-          <b>시안</b><span>그 문장으로 포스터를 먼저 세우고, 같은 문장 · 같은 색으로 카드를 잇습니다.</span>
+          <b>시안</b><span>그 문장으로 대표 결과물을 먼저 세우고, 같은 문장 · 같은 색으로 나머지를 잇습니다.</span>
         </li>
         <li class="step" style="--i:3">
           <span class="dot" aria-hidden="true"></span><span class="num">04</span>
           <div class="mini" aria-hidden="true"><div class="mi-poster"><i class="s"></i><i></i><i></i><span class="mi-mark"></span></div><div class="mi-card"><i class="s"></i><em></em></div></div>
-          <b>수정</b><span>고칠 곳을 받아 다듬습니다.</span>
+          <b>수정</b><span>고칠 곳을 받아 다듬습니다. 바꿀 때마다 혼자 정하지 않고 먼저 여쭙니다.</span>
         </li>
         <li class="step" style="--i:4">
           <span class="dot" aria-hidden="true"></span><span class="num">05</span>
           <div class="mini" aria-hidden="true"><div class="mi-poster done"><i class="s"></i><i></i><i></i></div><div class="mi-card done"><i class="s"></i><em></em></div></div>
-          <b>전달</b><span>포스터와 카드가 한 세트로, 인쇄용 · 게시용 파일로 갑니다.</span>
+          <b>전달</b><span>한 세트로 묶어, 인쇄용 · 게시용 파일로 드립니다.</span>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- CONTACT -->
+  <!-- CONTACT: 작업 의뢰 -->
   <section class="contact" id="contact">
     <div class="wrap">
       <div class="qa-room reveal">
-        <div class="qa-card" role="img" aria-label="질문 카드 No. 5 / 5 — Q. 준비 중인 전시는, 어떤 한 문장인가요?">
-          <div class="qa-hd"><span>QUESTION</span><span>No. 5 / 5</span></div>
+        <div class="qa-card" role="img" aria-label="질문 카드 — Q. 어떤 일을 맡기고 싶으신가요?">
+          <div class="qa-hd"><span>QUESTION</span><span>첫 질문</span></div>
           <span class="qa-q">Q.</span>
-          <p class="qa-qt" data-write>준비 중인 전시는,<br>어떤 한 문장인가요?</p>
+          <p class="qa-qt" data-write>어떤 일을<br>맡기고 싶으신가요?</p>
         </div>
         <div class="qa-side">
-          <span class="label">Contact · 마지막 질문</span>
-          <p class="qa-lead">영상에서는 제가 네 가지 질문에 답했습니다. 이번엔 제가 여쭤볼 차례예요. 한 줄로 정리가 안 되어도 괜찮습니다. 길게 적어 주시면 같이 줄여 보겠습니다.</p>
+          <span class="label">Contact · 작업 의뢰</span>
+          <p class="qa-lead">어떤 일이든 이 질문부터 드립니다. 정리가 안 되어 있어도 괜찮습니다. 아래 네 가지만 적어 보내 주시면, 나머지는 제가 여쭤 가며 채우겠습니다.</p>
+          <ol class="ask-list">
+            <li>브랜드 · 전시 이름</li>
+            <li>필요한 결과물 <span class="sub">포스터 · 카드 · 캐릭터 · 패키지 · 영상</span></li>
+            <li>마감 일정</li>
+            <li>예산 범위 <span class="sub">모르면 비워 두셔도 됩니다</span></li>
+          </ol>
           <div class="contact-act">
-            <a class="btn" href="mailto:junsu654@naver.com?subject=%5B%EC%9E%91%EC%97%85%20%EB%AC%B8%EC%9D%98%5D%20%EC%9D%B4%EB%A6%84%20%C2%B7%20%EB%A7%A1%EA%B8%B0%EA%B3%A0%20%EC%8B%B6%EC%9D%80%20%EC%9D%BC">답장 쓰기</a>
+            <a class="btn" href="mailto:junsu654@naver.com?subject=%5B%EC%9E%91%EC%97%85%20%EC%9D%98%EB%A2%B0%5D%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%C2%B7%20%EC%A0%84%EC%8B%9C%20%EC%9D%B4%EB%A6%84&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EB%B0%95%EC%A4%80%EC%88%98%20%EB%8B%98.%0D%0A%0D%0A1.%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%C2%B7%20%EC%A0%84%EC%8B%9C%20%EC%9D%B4%EB%A6%84%3A%0D%0A2.%20%ED%95%84%EC%9A%94%ED%95%9C%20%EA%B2%B0%EA%B3%BC%EB%AC%BC%20(%ED%8F%AC%EC%8A%A4%ED%84%B0%20%C2%B7%20%EC%B9%B4%EB%93%9C%20%C2%B7%20%EC%BA%90%EB%A6%AD%ED%84%B0%20%C2%B7%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%C2%B7%20%EC%98%81%EC%83%81)%3A%0D%0A3.%20%EB%A7%88%EA%B0%90%20%EC%9D%BC%EC%A0%95%3A%0D%0A4.%20%EC%98%88%EC%82%B0%20%EB%B2%94%EC%9C%84%20(%EB%AA%A8%EB%A5%B4%EB%A9%B4%20%EB%B9%84%EC%9B%8C%20%EB%91%90%EC%85%94%EB%8F%84%20%EB%90%A9%EB%8B%88%EB%8B%A4)%3A%0D%0A%0D%0A%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%9D%80%20%EB%A7%90%20(%EA%B8%B8%EC%96%B4%EB%8F%84%20%EA%B4%9C%EC%B0%AE%EC%8A%B5%EB%8B%88%EB%8B%A4)%3A%0D%0A">작업 의뢰하기</a>
             <a class="contact-mail" href="mailto:junsu654@naver.com">junsu654@naver.com</a>
           </div>
           <p class="contact-info">상시 연락 가능 · 견적 · 진행은 메일로 문의</p>
@@ -232,10 +342,10 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 박준수</span>
-    <span>서체: 마루부리 · Pretendard (OFL) · 첫 화면 영상: 직접 만든 13주 홍보 영상</span>
+    <span>서체: 마루부리 · Pretendard (OFL) · 첫 화면 영상: 직접 만든 뚝딱메이커 30초 홍보 영상</span>
   </div>
 </footer>
 
-<script src="main.js?v=1201f"></script>
+<script src="main.js?v=1202b"></script>
 </body>
 </html>

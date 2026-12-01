@@ -1,27 +1,30 @@
 // 박준수 사이트 — 영상 판 고르기 · 전시실 벽 색 · 작업별 등장 효과 · 메뉴 표시
 document.documentElement.classList.add('fx');
 
-// A · 첫 화면: 실제로 한 말들이 쏟아졌다가 줄이 그어지며 지워지고, USP 한 문장만 남음
+// A · 첫 화면: "이 사람에게 일을 맡겨도 될까?" → 여섯 작업에서 실제로 다룬 말들이 쏟아졌다가
+//     줄이 그어지며 지워지고, 답 = USP 한 문장만 남음
 (function () {
   var html = document.documentElement;
   var hero = document.querySelector('.hero');
   var box = hero && hero.querySelector('.chatter');
   if (!box || !html.classList.contains('intro')) return;
-  // 박준수가 이번 학기에 실제로 적은 말 (13주 기획 · 주차별 기준 한 줄 · 회고에서)
+  // 여섯 작업(단절 · 말타이포 · 뚝딱메이커 · 마눌루 · 롤렉스×코카콜라 · 홍보 영상)에 실제로 들어간 말
   var said = [
-    '말이 좀 많습니다', '비정상 속 그나마 정상', '가끔은 셰프', '컴퓨터, 잠, 친구랑 한잔',
-    '혼자 했다가, 엄청 혼났다', '중요한 건 혼자 정하지 않는다', '그냥, 지금처럼만', '말 많은 사람',
-    '같은 하늘도 시간마다 색이 다르다', '가벼워 보이는 긍정도 무게감이 있다', '머물고 싶은 곳엔 늘 빛이 있다',
-    '바래진 겉면, 그러나 영원한 내면', '내 삶의 흔적, 내 삶의 이유, 내 삶의 가치',
-    '읽기 어려움도 의미가 될 수 있으면 남겨 둔다', '특정 시기의 기억이 묻어 있는 것', '입대, 초등학생 시절, 퇴근길',
-    '20년이 지난 추억의 무게', '어두운것도 아니다. 밝은것도 아니다.', '목표를 다 이룬 나는 어디로 가고 있는가?',
-    '인생은 차가우나 마음은 따뜻해지길 원하고 있다', '따뜻한 마음을 가져가고 싶다',
-    '저는 바랜 겉면 아래 남은 빛을 찾는 디자이너입니다', '한쪽이 차면 다른 쪽이 비는 게',
-    '나는 행복하지 않은 사람이 아니야. 행복할 사람일뿐이지.'
+    'SNS 그 속에서 바래진 나를 돌아보다', '보여지는 나, 오늘의 기록', 'Painted Life, Faded Life', 'SIGNAL 01', '단절 · 자아 · 공허',
+    'X', 'CONTROLS', '웃어서', '안녕을',
+    '뚝딱! 즐기며 배우는 교통안전', '밀며 배우는 버스 놀이', '버스 안에 쏙! 수납 공간', '꺼내고 넣으며 정리 습관',
+    '캐릭터와 함께하는 역할놀이', '멈춰요!', '참 잘했어요!', '트램을 타고,', '놀이가 끝나도, 피드로 이어지는 안전 이야기',
+    '여기, 아직 따뜻해.', '이것도 같이 볼래?', '빼꼼', '찰싹', '발라당', '에휴', '뭐지', '뭘봐',
+    '함께하는 순간, 특별한 한 모금', 'ORIGINAL', 'LIME', 'ZERO SUGAR'
   ];
-  var big = { '말이 좀 많습니다': 1, '말 많은 사람': 1, '그냥, 지금처럼만': 1 };
+  var big = { 'X': 1, 'CONTROLS': 1, '웃어서': 1, '뚝딱! 즐기며 배우는 교통안전': 1, 'ZERO SUGAR': 1, '여기, 아직 따뜻해.': 1 };
   var h1 = hero.querySelector('h1');
   var n = window.innerWidth < 600 ? 60 : 120, frag = document.createDocumentFragment(), spans = [];
+  // 맨 처음: 맡기려는 사람의 질문 (줄이 그어지지 않고, 답이 나오면 말 무더기와 함께 사라짐)
+  var ask = document.createElement('span');
+  ask.className = 'w ask';
+  ask.innerHTML = '<b>Q.</b>이 사람에게, 일을 맡겨도 될까?';
+  frag.appendChild(ask);
   for (var i = 0; i < n; i++) {
     var t = said[(i * 7 + (i >> 3)) % said.length];
     var s = document.createElement('span');
@@ -78,19 +81,32 @@ document.documentElement.classList.add('fx');
     h1.style.transform = '';
   }
   hero.classList.add('talk');
+  at(80, function () { ask.classList.add('in'); });          // 질문이 먼저 (0.8초 머묾)
   var all = spans.concat([keep]);
-  all.forEach(function (s, i) { at(80 + i * (1300 / all.length), function () { s.classList.add('in'); }); });
+  all.forEach(function (s, i) { at(900 + i * (1300 / all.length), function () { s.classList.add('in'); }); });
   // 줄긋기 순서는 화면에 맞춰 덜어낸 뒤의 말들로 정함
-  at(2100, function () {
+  at(2900, function () {
     var left = spans.slice().sort(function () { return Math.random() - .5; });
     left.forEach(function (s, i) { timers.push(setTimeout(function () { s.classList.add('x'); }, i * (1200 / left.length))); });
   });
-  at(3400, function () { hero.classList.add('lead'); });   // 줄긋기가 끝나면 작은 한 줄이 먼저
-  at(3900, grow);
-  at(5100, function () { hero.classList.add('done'); startVideo(); });
-  at(5800, finish);
+  at(4200, function () { hero.classList.add('lead'); });   // 줄긋기가 끝나면 작은 한 줄이 먼저
+  at(4700, grow);
+  at(5900, function () { hero.classList.add('done'); startVideo(); });
+  at(6600, finish);
   // 기다리기 싫으면 클릭 · 키 한 번으로 바로 완성 화면 (스크롤로는 끊기지 않음)
   ['keydown', 'pointerdown'].forEach(function (ev) { window.addEventListener(ev, finish, { passive: true }); });
+})();
+
+// 메뉴 WORK 서브 카테고리: 화살표 버튼으로 열고 닫기 (폰) · 바깥 누르기 / Esc로 닫기
+(function () {
+  var wrap = document.querySelector('.nav-work');
+  var btn = wrap && wrap.querySelector('.sub-btn');
+  if (!btn) return;
+  function set(open) { wrap.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  btn.addEventListener('click', function (e) { e.stopPropagation(); set(!wrap.classList.contains('open')); });
+  document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && wrap.classList.contains('open')) { set(false); btn.focus(); } });
+  wrap.querySelectorAll('.subnav a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
 })();
 
 // 영상 판 고르기: 세로로 긴 화면(폰)은 4:5, 가로 화면은 16:9
@@ -188,6 +204,7 @@ document.querySelectorAll('.player').forEach(function (pl) {
   if (!pieces.length) return;
   var ticking = false;
   var body = document.body;
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function update() {
     ticking = false;
@@ -203,9 +220,16 @@ document.querySelectorAll('.player').forEach(function (pl) {
     pieces.forEach(function (p, i) {
       var lit = inWork && i === active;
       p.classList.toggle('is-lit', lit);
-      p.classList.toggle('on', lit);   // 작업별 등장 효과(화면 켜짐 · 카드 펼침 · 글자 쓰기)
+      p.classList.toggle('on', lit);   // 작업별 등장 효과(화면 켜짐 · 카드 펼침 · 도장 · 스티커)
+      // 영상 작업은 가운데 왔을 때만 소리 없이 재생
+      var v = p.querySelector('video');
+      if (v) {
+        if (lit && v.paused && !still) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+        else if (!lit && !v.paused) v.pause();
+      }
     });
-    if (inWork) body.setAttribute('data-wall', String(active + 1));
+    // 벽 색 = 그 작업의 data-wall (같은 색이 두 번 나와도 됨)
+    if (inWork) body.setAttribute('data-wall', pieces[active].getAttribute('data-wall') || String(active + 1));
     else body.removeAttribute('data-wall');
   }
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
@@ -222,9 +246,9 @@ document.querySelectorAll('.player').forEach(function (pl) {
   if (!links.length || !('IntersectionObserver' in window)) return;
   var map = {};
   links.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) map[s.id] = a; });
-  // SERVICES 링크가 일하는 순서(process) 구역에서도 켜지게
+  // 일하는 순서(process)는 ABOUT(일하는 방식)에 이어지는 구역 — ABOUT 메뉴가 켜지게
   var proc = document.getElementById('process');
-  if (proc && map.services) map.process = map.services;
+  if (proc && map.about) map.process = map.about;
 
   function mark(a) {
     links.forEach(function (l) { l.removeAttribute('aria-current'); });

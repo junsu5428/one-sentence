@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>30초 홍보 영상 — '말이 좀 많습니다' · 박준수</title>
-<meta name="description" content="소리 없이 자동 재생돼도 자막만으로 읽히는 30초 홍보 영상. 폰 4:5 · 가로 16:9 두 판.">
-<meta property="og:title" content="30초 홍보 영상 — '말이 좀 많습니다' · 박준수">
-<meta property="og:description" content="자막만으로 읽히는 30초 홍보 영상, 4:5 · 16:9 두 판.">
+<title>뚝딱메이커 — 몸으로 익히는 교통안전 · 박준수</title>
+<meta name="description" content="영유아 교통안전 장난감 브랜드 뚝딱메이커 — 교구 · 굿즈 · 피드에 흩어진 말을 '몸으로 익히는 안전' 한 문장으로 묶은 수업 과제.">
+<meta property="og:title" content="뚝딱메이커 — 몸으로 익히는 교통안전 · 박준수">
+<meta property="og:description" content="교구 · 굿즈 · 피드를 '말로 주입하는 안전이 아니라, 몸으로 익히는 안전' 한 문장으로.">
 <meta property="og:image" content="https://one-sentence-indol.vercel.app/assets/og.jpg">
 <meta property="og:url" content="https://one-sentence-indol.vercel.app/work-03.html">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="tokens.css?v=1201f">
-<link rel="stylesheet" href="style.css?v=1201f">
+<link rel="stylesheet" href="tokens.css?v=1202b">
+<link rel="stylesheet" href="style.css?v=1202b">
 </head>
 <body class="room" data-wall="3">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -23,9 +23,20 @@
   <div class="wrap">
     <a class="home" href="index.html">박준수</a>
     <nav aria-label="주 메뉴">
-      <a href="index.html#work" aria-current="page"><span>WORK</span></a>
+      <div class="nav-work">
+        <a href="index.html#work" aria-current="page"><span>WORK</span></a>
+        <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-work"><span class="sr">작업 목록 열기</span></button>
+        <ul class="subnav" id="sub-work" aria-label="작업 목록">
+          <li><a href="work-01.html"><b>01</b>단절</a></li>
+          <li><a href="work-02.html"><b>02</b>말타이포 포스터</a></li>
+          <li><a href="work-03.html" aria-current="page"><b>03</b>뚝딱메이커</a></li>
+          <li><a href="work-04.html"><b>04</b>마눌루 — 치포 · 포페</a></li>
+          <li><a href="work-05.html"><b>05</b>롤렉스 × 코카콜라</a></li>
+          <li><a href="work-06.html"><b>06</b>뚝딱메이커 홍보 영상</a></li>
+        </ul>
+      </div>
       <a href="index.html#services"><span>SERVICES</span></a>
-      <a href="about.html"><span>ABOUT</span></a>
+      <a href="index.html#about"><span>ABOUT</span></a>
       <a href="index.html#contact"><span>CONTACT</span></a>
     </nav>
   </div>
@@ -33,28 +44,30 @@
 
 <main id="main">
   <div class="wrap">
-    <header class="work-head">
-      <span class="label">Work 03 / 03</span>
-      <h1>30초 홍보 영상 — '말이 좀 많습니다'</h1>
-      <p class="meta">짧은 홍보 영상 · 30초 · 4:5 / 16:9 · 2026 · 수업 과제 (SNS소셜미디어디자인실무응용 13주)</p>
+    <header class="work-head has-logo">
+      <img class="work-logo" src="assets/w03_logo.png" width="400" height="400" alt="뚝딱메이커 로고 — 무지개 원 안에 '뚝딱메이커' 글자">
+      <div>
+        <span class="label">Work 03 / 06</span>
+        <h1>뚝딱메이커 — 몸으로 익히는 교통안전</h1>
+        <p class="meta">브랜드 · 캐릭터 · 교구 · 굿즈 · 인스타 피드 · 2026 · 1학기 SNS소셜미디어실무기초 · 웹디자인실무기초 과제</p>
+      </div>
     </header>
 
     <!-- ① 결과 먼저 -->
     <section class="result" aria-label="결과 화면">
       <figure class="reveal">
-        <div class="player">
-          <button class="cover" type="button" aria-label="30초 홍보 영상 재생">
-            <span class="qcard">
-              <img src="assets/w03_card.jpg" width="1600" height="900" alt="">
-              <span class="qcard-box" aria-hidden="true"><span class="qcard-qt" data-write>친구들이<br>보는 나는?</span></span>
-            </span>
-            <span class="play">▶ 영상 재생 · 30초</span>
-          </button>
-          <video playsinline preload="metadata" poster="assets/w03_still_4.jpg"
-            data-wide="assets/video/promo_16x9.mp4" data-tall="assets/video/promo_4x5.mp4"
-            aria-label="30초 홍보 영상. 질문 카드 네 장과 짧은 답, 끝 화면 '말 많은 사람'"></video>
+        <div class="piece-frame">
+          <img src="assets/w03_board.jpg" width="1600" height="900"
+            alt="버스 교구 소개 보드 — 뚜껑을 열면 횡단보도 판과 캐릭터 블록이 들어 있고, '밀며 배우는 버스 놀이' '버스 안에 쏙! 수납 공간' '꺼내고 넣으며 정리 습관' '캐릭터와 함께하는 역할놀이'">
         </div>
-        <figcaption>폰에서는 4:5, 노트북에서는 16:9 판이 재생됩니다 · 음악: "Just Keep Walking" — Michael Ramir C. (Mixkit 무료 음원)</figcaption>
+        <figcaption>버스 교구 소개 — 밀고 · 열고 · 꺼내고 · 넣는 네 가지 동작 · 장면 배경은 AI 합성 포함</figcaption>
+      </figure>
+      <figure class="reveal">
+        <div class="piece-frame">
+          <img src="assets/w03_feed.jpg" width="1800" height="1018" loading="lazy"
+            alt="인스타그램 피드 @ddukddakmaker 화면 — 휴대폰 프로필과 게시물 세 장, 아래로 둥근 하이라이트 아이콘">
+        </div>
+        <figcaption>인스타 피드 — 놀이가 끝난 뒤에도 이어지는 안전 이야기</figcaption>
       </figure>
     </section>
 
@@ -62,11 +75,11 @@
     <section class="section reveal" aria-label="맡았던 일과 문제">
       <dl class="brief">
         <dt>맡았던 일</dt>
-        <dd>질문 고르기 · 장면표 · 서류 그래픽 · HTML로 장면 짜기 · 녹화까지, 30초 영상 한 편을 두 비율로 혼자 만들었습니다.</dd>
+        <dd>브랜드 이름 · 로고 · 캐릭터(새끼 오리 조종사 카나드와 엔터) · 교구(버스 · 트램 · 트럭) · 굿즈 · 인스타 피드까지, 한 브랜드를 기획하고 디자인했습니다.</dd>
         <dt>클라이언트의 문제</dt>
-        <dd>수업 과제입니다. 사이트 첫 화면에서 소리 없이 자동 재생될 수 있어서, 자막만 읽어도 "어떤 사람인지" 한 줄이 남아야 했습니다.</dd>
+        <dd>수업 과제로 만든 가상 브랜드입니다. 받는 사람은 어린이집 교사와 다섯 살 아이의 엄마. "안전이 중요하다"는 말은 이미 너무 많아서, 말을 더 얹는 대신 아이가 직접 손으로 해 보게 만들어야 했습니다.</dd>
         <dt>이렇게 풀었습니다</dt>
-        <dd>질문 카드 네 장 + 20자 안쪽의 짧은 답으로 나누고, 화면 글자는 "글자 수 ÷ 초 ≤ 7" 규칙에 맞춰 1.2초 이상 머물게 했습니다. 끝 화면에는 큰 글자 한 줄만 남겼습니다.</dd>
+        <dd>어린이집 교사인 어머니의 이야기를 듣고 받아 적다가 "말로 주입하는 안전이 아니라, 몸으로 익히는 안전" 한 문장을 골랐습니다. 교구는 밀고 · 꺼내고 · 넣는 동작으로, 굿즈는 "멈춰요!" "참 잘했어요!" 같은 짧은 말 하나로, 피드는 놀이가 끝난 뒤의 이야기로 그 한 문장을 이었습니다.</dd>
       </dl>
     </section>
   </div>
@@ -74,24 +87,29 @@
   <!-- ③ 기준 한 줄 -->
   <section class="standard reveal" aria-label="기준 한 줄">
     <div class="wrap">
-      <span class="label">보고 나서 기억했으면 하는 한 줄 · 13주 기획</span>
-      <blockquote><p>말 많고, 지금처럼 사는 사람.</p></blockquote>
+      <span class="label">이 작업에서 지킨 한 줄 · 브랜드 스토리</span>
+      <blockquote><p>말로 주입하는 안전이 아니라, 몸으로 익히는 안전.</p></blockquote>
     </div>
   </section>
 
   <div class="wrap">
-    <section class="section" aria-label="장면">
-      <div class="section-head"><span class="label">장면</span></div>
-      <div class="more">
-        <figure class="reveal"><img src="assets/w03_still_14.jpg" width="1280" height="720" loading="lazy" alt="어두운 바탕 위 인스탁스 사진 한 장 — 소주 뚜껑으로 만든 꽃, 2022.12 날짜 도장"><figcaption class="credit">Q2 "친구랑 한잔" 장면 — 직접 찍은 사진</figcaption></figure>
-        <figure class="reveal"><img src="assets/w03_still_23.jpg" width="1280" height="720" loading="lazy" alt="왼쪽 미색 면에 '5년 뒤엔?', 오른쪽 타워 앞에 선 뒷모습 사진"><figcaption class="credit">마무리 질문 "5년 뒤엔?"</figcaption></figure>
+    <section class="section" aria-label="같은 한 문장으로 이어진 것들">
+      <div class="section-head">
+        <span class="label">같은 한 문장으로 이어진 것들</span>
       </div>
+      <div class="more">
+        <figure class="reveal"><img src="assets/w03_bus.jpg" width="1400" height="788" loading="lazy" alt="마을 길 위의 연두색 버스 교구와 신호등, 오리 캐릭터 둘"><figcaption class="credit">버스 — 밀며 배우는 버스 놀이</figcaption></figure>
+        <figure class="reveal"><img src="assets/w03_tram.jpg" width="1400" height="788" loading="lazy" alt="정류장 앞 노란 트램 교구와 오리 캐릭터 둘"><figcaption class="credit">트램 — 정류장에서 타고 내리기</figcaption></figure>
+        <figure class="reveal"><img src="assets/w03_truck.jpg" width="1400" height="788" loading="lazy" alt="파란 트럭 교구와 연두색 짐칸, 오리 캐릭터 둘"><figcaption class="credit">트럭 — 밀고 싣고 내리기</figcaption></figure>
+        <figure class="reveal"><img src="assets/w03_goods.jpg" width="1400" height="788" loading="lazy" alt="굿즈 모음 — 아크릴 스탠드 '멈춰요!', 놀이 테이블, 뱃지 '참 잘했어요!'"><figcaption class="credit">굿즈 — 아크릴 스탠드 "멈춰요!" · 놀이 테이블 · 뱃지 "참 잘했어요!"</figcaption></figure>
+      </div>
+      <p class="credit">교구 · 굿즈 장면의 배경은 AI 합성 포함 · 브랜드 · 캐릭터 · 교구 디자인은 직접 작업</p>
     </section>
 
     <nav class="pager" aria-label="작업 넘기기">
       <a href="work-02.html">← 02 말타이포 포스터</a>
-      <a class="btn" href="mailto:junsu654@naver.com?subject=%5B%EC%9E%91%EC%97%85%20%EB%AC%B8%EC%9D%98%5D%20%EC%9D%B4%EB%A6%84%20%C2%B7%20%EB%A7%A1%EA%B8%B0%EA%B3%A0%20%EC%8B%B6%EC%9D%80%20%EC%9D%BC">작업 문의하기</a>
-      <a href="work-01.html">01 단절 →</a>
+      <a class="btn" href="mailto:junsu654@naver.com?subject=%5B%EC%9E%91%EC%97%85%20%EC%9D%98%EB%A2%B0%5D%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%C2%B7%20%EC%A0%84%EC%8B%9C%20%EC%9D%B4%EB%A6%84&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EB%B0%95%EC%A4%80%EC%88%98%20%EB%8B%98.%0D%0A%0D%0A1.%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%C2%B7%20%EC%A0%84%EC%8B%9C%20%EC%9D%B4%EB%A6%84%3A%0D%0A2.%20%ED%95%84%EC%9A%94%ED%95%9C%20%EA%B2%B0%EA%B3%BC%EB%AC%BC%20(%ED%8F%AC%EC%8A%A4%ED%84%B0%20%C2%B7%20%EC%B9%B4%EB%93%9C%20%C2%B7%20%EC%BA%90%EB%A6%AD%ED%84%B0%20%C2%B7%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%C2%B7%20%EC%98%81%EC%83%81)%3A%0D%0A3.%20%EB%A7%88%EA%B0%90%20%EC%9D%BC%EC%A0%95%3A%0D%0A4.%20%EC%98%88%EC%82%B0%20%EB%B2%94%EC%9C%84%20(%EB%AA%A8%EB%A5%B4%EB%A9%B4%20%EB%B9%84%EC%9B%8C%20%EB%91%90%EC%85%94%EB%8F%84%20%EB%90%A9%EB%8B%88%EB%8B%A4)%3A%0D%0A%0D%0A%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%9D%80%20%EB%A7%90%20(%EA%B8%B8%EC%96%B4%EB%8F%84%20%EA%B4%9C%EC%B0%AE%EC%8A%B5%EB%8B%88%EB%8B%A4)%3A%0D%0A">작업 의뢰하기</a>
+      <a href="work-04.html">04 마눌루 →</a>
     </nav>
   </div>
 </main>
@@ -99,9 +117,9 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 박준수</span>
-    <span>사진 · 그래픽은 직접 촬영 · 제작 · 음악은 Mixkit 무료 라이선스</span>
+    <span>장면 배경 이미지는 AI 합성 포함 · 브랜드 · 캐릭터 · 교구 디자인은 직접 작업</span>
   </div>
 </footer>
-<script src="main.js?v=1201f"></script>
+<script src="main.js?v=1202b"></script>
 </body>
 </html>

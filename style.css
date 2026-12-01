@@ -200,7 +200,7 @@ body[data-wall="2"] { /* 말타이포 — 먹색 벽, 글자 뒤집기 */
   --wall-ink: var(--color-bg);
   --wall-sub: color-mix(in srgb, var(--color-bg) 66%, var(--color-ink));
 }
-body[data-wall="3"] { /* 홍보 영상 — 13주 청록 */
+body[data-wall="3"] { /* 뚝딱메이커 · 홍보 영상 — 청록 */
   --wall-bg: color-mix(in srgb, var(--color-wall-3) 62%, var(--color-bg));
   background-color: var(--wall-bg);
   --wall-sub: color-mix(in srgb, var(--color-ink) 78%, var(--color-wall-3));
@@ -300,7 +300,8 @@ html.fx .on .fan > *, html.fx .on.fan > * { transform: none; }
 
 /* ── SERVICES ───────────────────────── */
 /* 맡길 일 3개 = WORK 전시실 색을 가진 패널 3개 (각 일을 보여 주는 작업의 벽 색) */
-.services { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 1.6vw, 22px); }
+.services { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(12px, 1.6vw, 22px); }
+@media (max-width: 1100px) { .services { grid-template-columns: repeat(2, 1fr); } }
 .service {
   --p-bg: var(--color-bg); --p-ink: var(--color-ink); --p-sub: var(--color-sub);
   background: var(--p-bg); color: var(--p-ink);
@@ -402,6 +403,7 @@ html.fx .qa-room.on .qa-side > :nth-child(1) { transition-delay: 2.4s; }
 html.fx .qa-room.on .qa-side > :nth-child(2) { transition-delay: 2.65s; }
 html.fx .qa-room.on .qa-side > :nth-child(3) { transition-delay: 2.9s; }
 html.fx .qa-room.on .qa-side > :nth-child(4) { transition-delay: 3.15s; }
+html.fx .qa-room.on .qa-side > :nth-child(5) { transition-delay: 3.4s; }
 html.fx .qa-room.on .qa-side > * { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html.fx .qa-room .qa-card, html.fx .qa-room .qa-side > * { opacity: 1; transform: none; transition: none; }
@@ -608,7 +610,7 @@ html.intro .hero.lead .hero-lead { opacity: 1; transform: none; transition: opac
 
 /* 구역 제목은 노트북에서 한 줄로 (폰처럼 좁은 화면에서만 자연스럽게 줄바꿈) */
 .section-head h2 { max-width: none; }
-@media (min-width: 821px) { #work .section-head h2, #services .section-head h2, #process .section-head h2 { white-space: nowrap; } }
+@media (min-width: 821px) { #work .section-head h2, #services .section-head h2, #about .section-head h2, #process .section-head h2 { white-space: nowrap; } }
 
 /* 03 홍보 영상(메인): 카드를 위로, 질문이 다 써지면 아래 빈 자리에 직접 찍은 내 사진이 한 장씩 펼쳐짐 */
 .qcard.top .qcard-box { top: 8.333%; }
@@ -669,3 +671,141 @@ html.fx .service.on:hover, .service:hover {
 .hero-jobs .j-poster { background: var(--color-ink); color: var(--color-bg); }
 .hero-jobs .j-film { background: color-mix(in srgb, var(--color-wall-3) 62%, var(--color-bg)); color: var(--color-ink); }
 .hero-jobs + .hero-act { margin-top: 22px; }
+
+/* ═══ 15주 전 교수님 피드백 반영 (2026-12-02) ═══ */
+
+/* 화면 읽기 프로그램용 글자 (눈에는 안 보임) */
+.nb { white-space: nowrap; }
+.contact { overflow-x: clip; } /* 기울인 질문 카드가 폰에서 몇 px 삐져나가지 않게 */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* GNB — WORK 아래 작업 6개 서브 카테고리 (노트북: 마우스 올리면 · 폰: 화살표 버튼) */
+.gnb nav { align-items: center; }
+.nav-work { position: relative; display: flex; align-items: center; }
+.nav-work > a { padding-right: 2px; }
+.sub-btn {
+  min-width: 32px; min-height: 56px; padding: 0; margin: 0 6px 0 0; border: 0; background: none; color: inherit; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.sub-btn::before {
+  content: ""; width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg); transition: transform .25s ease;
+}
+.subnav {
+  position: absolute; left: 0; top: 100%; z-index: 30; min-width: 270px; margin: 0; padding: 8px 0; list-style: none;
+  background: var(--gnb-bg, var(--color-bg)); border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  box-shadow: 0 20px 34px -20px color-mix(in srgb, var(--color-ink) 50%, transparent);
+  opacity: 0; visibility: hidden; transform: translateY(-6px);
+  transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s;
+}
+.nav-work.open .subnav, .nav-work:has(.subnav a:focus-visible) .subnav { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.nav-work.open .sub-btn::before { transform: translateY(2px) rotate(-135deg); }
+@media (hover: hover) {
+  .nav-work:hover .subnav { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .nav-work:hover .sub-btn::before { transform: translateY(2px) rotate(-135deg); }
+}
+.gnb .subnav a {
+  display: flex; justify-content: flex-start; gap: 14px; min-height: 44px; padding: 0 20px;
+  font-weight: 500; letter-spacing: 0; white-space: nowrap;
+}
+.subnav a b { min-width: 22px; font-size: var(--size-small); font-weight: 700; color: var(--color-accent); letter-spacing: .06em; }
+.gnb .subnav a:hover, .gnb .subnav a[aria-current="page"] { background: color-mix(in srgb, currentColor 8%, transparent); }
+.gnb .subnav a[aria-current="page"] { font-weight: 700; }
+body.room .gnb { --gnb-bg: var(--wall-bg); }
+@media (max-width: 520px) {
+  .sub-btn { min-width: 40px; min-height: 44px; margin-right: 0; }
+  .subnav { min-width: 250px; }
+}
+
+/* 첫 화면 연출 맨 처음: 맡기려는 사람의 질문 — 이어서 작업에서 다룬 말들이 쏟아지고, 답(USP)만 남음 */
+.chatter .w.ask {
+  display: block; width: fit-content; max-width: 100%; margin: 0 0 .6em;
+  font-family: var(--font-head); font-size: var(--size-h2); line-height: var(--leading-head); color: var(--color-ink);
+}
+.chatter .w.ask b { color: var(--color-accent); font-weight: 400; margin-right: .3em; }
+
+/* 첫 화면 맡길 일 4칸 — 캐릭터 · 패키지는 선 색(베이지)을 미색에 섞음 */
+.hero-jobs .j-char { background: color-mix(in srgb, var(--color-line) 62%, var(--color-bg)); color: var(--color-ink); }
+
+/* 03 뚝딱메이커(메인) — 보드가 붙은 뒤 로고 도장이 찍힘 */
+.stamped { position: relative; line-height: 0; }
+#work .stamp {
+  position: absolute; right: -3.5%; bottom: -9%; width: 16%; height: auto; max-height: none;
+  box-shadow: none; filter: drop-shadow(0 6px 10px color-mix(in srgb, var(--color-ink) 30%, transparent));
+  transform: rotate(-8deg);
+}
+html.fx #work .stamp { opacity: 0; transform: scale(2.2) rotate(-24deg); transition: transform .5s cubic-bezier(.3, 1.5, .5, 1), opacity .2s ease; transition-delay: .9s; }
+html.fx #work .on .stamp, #work .piece:hover .piece-frame .stamp { opacity: 1; transform: rotate(-8deg); }
+
+/* 04 마눌루 — 크림 스티커 시트 위에 이모티콘이 한 장씩 붙음 */
+.sheet {
+  width: 100%; display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(6px, 1.6vw, 24px);
+  align-items: center; justify-items: center; padding: clamp(14px, 3vw, 44px);
+  background: color-mix(in srgb, var(--color-line) 30%, var(--color-bg));
+}
+#work .sheet img, .result .sheet img, .sheet img { width: 100%; max-width: 200px; height: auto; max-height: none; box-shadow: none; }
+html.fx .sheet img { opacity: 0; transform: scale(.3) rotate(-14deg); transition: transform .55s cubic-bezier(.3, 1.6, .5, 1), opacity .25s ease; transition-delay: calc(.5s + var(--i) * .12s); }
+html.fx .on .sheet img { opacity: 1; transform: none; }
+
+/* 06 홍보 영상(메인) — 가운데 오면 소리 없이 재생 */
+#work .vid {
+  display: block; height: auto; aspect-ratio: 16 / 9; background: var(--color-ink);
+  width: min(calc(80vh * 16 / 9), calc(100vw - 2 * var(--gutter) - 2 * clamp(12px, 3vw, 44px) - 4px), 1300px);
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--color-ink) 14%, transparent), 0 14px 28px -14px color-mix(in srgb, var(--color-ink) 28%, transparent);
+}
+@media (max-aspect-ratio: 1/1) {
+  #work .vid { aspect-ratio: 4 / 5; width: min(calc(70vh * 4 / 5), calc(100vw - 2 * var(--gutter) - 2 * clamp(12px, 3vw, 44px) - 4px)); }
+}
+
+/* SERVICES 03 캐릭터 · 패키지 — 베이지 패널 (마눌루 크림 톤) */
+.service.p-char { --p-bg: color-mix(in srgb, var(--color-line) 62%, var(--color-bg)); --p-sub: color-mix(in srgb, var(--color-ink) 70%, var(--color-line)); }
+.service .ex + .ex { border-top: 0; padding-top: 0; margin-top: -8px; }
+
+/* ABOUT (메인 안) — 맡기면 잘할까? : 말이 많은 사람이라 이 일을 잘합니다 */
+.about-intro { font-family: var(--font-head); font-size: var(--size-h3); line-height: 1.75; max-width: 40em; margin-bottom: calc(var(--space-item) * 2.5); }
+.ways { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2.4vw, 32px); }
+.way { border-top: 2px solid var(--color-ink); padding-top: 18px; display: grid; gap: 10px; align-content: start; }
+.way .no { font-size: var(--size-small); color: var(--color-accent); font-weight: 700; letter-spacing: .06em; }
+.way h3 { font-family: var(--font-body); font-weight: 700; font-size: var(--size-h3); letter-spacing: -0.01em; }
+html.fx .way.reveal { transition-delay: calc(var(--i) * .15s); }
+.cut { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; }
+.cut s { position: relative; text-decoration: none; color: var(--color-sub); font-size: var(--size-small); }
+.cut s::after { content: ""; position: absolute; left: -2px; right: -2px; top: 55%; height: 1.5px; background: var(--color-ink); transform-origin: left center; }
+.cut b { font-family: var(--font-head); font-weight: 400; font-size: var(--size-h3); color: var(--color-accent); }
+html.fx .cut s::after { transform: scaleX(0); transition: transform .3s ease; }
+html.fx .on .cut s::after { transform: scaleX(1); transition-delay: calc(1s + var(--i) * .35s); }
+html.fx .cut b { opacity: 0; transition: opacity .6s ease; }
+html.fx .on .cut b { opacity: 1; transition-delay: 2.2s; }
+.about-more {
+  margin-top: calc(var(--space-item) * 3); padding-top: 28px; border-top: 1px solid var(--color-line);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(24px, 4vw, 56px); align-items: start;
+}
+.about-tools { display: grid; gap: 14px; }
+.etc-one { margin: 0; display: grid; gap: 10px; }
+.etc-one img { width: 100%; border: 1px solid var(--color-line); }
+.etc-one figcaption .label { margin-right: 8px; }
+.etc-one figcaption .sub { display: block; font-size: var(--size-small); }
+
+/* CONTACT — 작업 의뢰: 보내 주실 네 가지 */
+.ask-list { margin: 0; padding: 0; list-style: none; counter-reset: ask; border-top: 1px solid var(--color-line); }
+.ask-list li { counter-increment: ask; padding: 9px 0; border-bottom: 1px solid var(--color-line); display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; }
+.ask-list li::before { content: counter(ask); width: 16px; font-size: var(--size-small); font-weight: 700; color: var(--color-accent); }
+.ask-list .sub { font-size: var(--size-small); }
+
+/* 작업 상세 — 가상 콜라보 알림 · 영상 두 판 · 캐릭터 둘 */
+.notice { display: inline-block; margin-top: 12px; padding: 6px 10px; border: 1px solid currentColor; font-size: var(--size-small); letter-spacing: .02em; }
+.vids { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 28px); align-items: start; }
+.vids figure { margin: 0; }
+.result .vids video { width: 100%; height: auto; max-height: none; background: var(--color-ink); }
+.duo .tile { display: flex; justify-content: center; padding: 28px; background: color-mix(in srgb, var(--color-line) 30%, var(--color-bg)); }
+.duo .tile img { width: min(260px, 70%); border-color: transparent !important; }
+.duo figcaption b { font-family: var(--font-head); font-weight: 400; font-size: var(--size-h3); margin-right: 8px; color: var(--wall-ink, var(--color-ink)); }
+
+@media (max-width: 820px) {
+  .services, .ways, .about-more, .vids { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.fx .sheet img, html.fx .cut b { opacity: 1; transform: none; transition: none; }
+  html.fx #work .stamp { opacity: 1; transform: rotate(-8deg); transition: none; }
+  html.fx .cut s::after { transform: scaleX(1); transition: none; }
+}
