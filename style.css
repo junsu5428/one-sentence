@@ -366,27 +366,47 @@ html:not(.fx) .step .dot { background: var(--color-accent); border-color: var(--
 
 /* ── CONTACT: 13주 영상 질문 카드를 잇는 다섯 번째 질문 ── */
 .qa-room {
-  background: color-mix(in srgb, var(--color-wall-3) 62%, var(--color-bg));
-  padding: clamp(28px, 5vw, 72px);
+  padding: clamp(12px, 3vw, 40px) 0;
   display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center;
 }
+/* 카드 종이 = 선 색을 미색에 살짝 섞은 색 (13주 카드 종이처럼) */
 .qa-card {
-  position: relative; background-color: var(--color-bg); aspect-ratio: 760 / 520; container-type: inline-size;
+  position: relative; background-color: color-mix(in srgb, var(--color-line) 30%, var(--color-bg)); aspect-ratio: 760 / 520; container-type: inline-size;
   transform: rotate(-1.5deg);
-  box-shadow: 0 20px 44px -18px color-mix(in srgb, var(--color-ink) 55%, transparent);
-  background-image: repeating-linear-gradient(180deg, transparent 0 calc(8.55cqw - 2px), var(--color-line) calc(8.55cqw - 2px) 8.55cqw);
-  background-position: 0 19.7cqw;
+  box-shadow: 0 22px 44px -20px color-mix(in srgb, var(--color-ink) 50%, transparent);
 }
-.qa-card::before { content: ""; position: absolute; left: 15.8cqw; top: 0; bottom: 0; width: 2px; background: color-mix(in srgb, var(--color-accent) 45%, transparent); }
-.qa-hd { position: absolute; left: 5.3cqw; right: 5.3cqw; top: 4.5cqw; display: flex; justify-content: space-between; font-size: 3.1cqw; letter-spacing: .08em; color: var(--color-sub); border-bottom: 2px solid color-mix(in srgb, var(--color-ink) 60%, transparent); padding-bottom: 1.8cqw; }
-.qa-q { position: absolute; left: 4.2cqw; top: 21.6cqw; font-family: var(--font-head); font-size: 8cqw; line-height: 1; color: var(--color-accent); }
-.qa-qt { position: absolute; left: 19.7cqw; right: 4cqw; top: 21.4cqw; font-family: var(--font-head); font-size: 7cqw; line-height: 1.2214; color: var(--color-ink); letter-spacing: 0; }
+.qa-card::before { /* 줄 (카드 안쪽이라 카드 폭 기준 cqw가 맞음) */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: repeating-linear-gradient(180deg, transparent 0 calc(8.55cqw - 1.5px), color-mix(in srgb, var(--color-wall-1) 80%, var(--color-ink)) calc(8.55cqw - 1.5px) 8.55cqw);
+  background-position: 0 19.7cqw; opacity: .55;
+}
+.qa-card::after { content: ""; position: absolute; left: 15.8cqw; top: 0; bottom: 0; width: 2px; background: color-mix(in srgb, var(--color-accent) 40%, transparent); pointer-events: none; }
+.qa-hd { position: absolute; z-index: 1; left: 5.3cqw; right: 5.3cqw; top: 4.5cqw; display: flex; justify-content: space-between; font-size: 3.1cqw; letter-spacing: .08em; color: var(--color-sub); border-bottom: 2px solid color-mix(in srgb, var(--color-ink) 60%, transparent); padding-bottom: 1.8cqw; }
+.qa-q { position: absolute; z-index: 1; left: 4.2cqw; top: 21.6cqw; font-family: var(--font-head); font-size: 8cqw; line-height: 1; color: var(--color-accent); }
+.qa-qt { position: absolute; z-index: 1; left: 19.7cqw; right: 4cqw; top: 21.4cqw; font-family: var(--font-head); font-size: 7cqw; line-height: 1.2214; color: var(--color-ink); letter-spacing: 0; }
 .qa-side { display: grid; gap: 16px; }
 .qa-lead { max-width: 30em; }
-.qa-room .label, .qa-room .contact-info { color: color-mix(in srgb, var(--color-ink) 78%, var(--color-wall-3)); }
 .qa-room .contact-act { margin-top: 8px; }
 .qa-room .contact-info { margin-top: 0; }
-.qa-room .contact-mail { border-bottom-color: color-mix(in srgb, var(--color-ink) 30%, transparent); }
+
+/* 연락 카드 연출: 카드가 위에서 기울어진 채 내려와 놓이고 → 질문이 써지고 → 오른쪽 글이 차례로 떠오름 */
+html.fx .qa-room.reveal { opacity: 1; transform: none; }
+html.fx .qa-room .qa-card {
+  opacity: 0; transform: translateY(-70px) rotate(-7deg) scale(1.06);
+  transition: opacity .5s ease, transform .9s cubic-bezier(.2, .9, .25, 1.12);
+}
+html.fx .qa-room.on .qa-card { opacity: 1; transform: rotate(-1.5deg); }
+html.fx .qa-room.on .qa-qt .ch { animation-delay: calc(1s + var(--i) * .12s); }
+html.fx .qa-room .qa-side > * { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+html.fx .qa-room.on .qa-side > :nth-child(1) { transition-delay: 2.4s; }
+html.fx .qa-room.on .qa-side > :nth-child(2) { transition-delay: 2.65s; }
+html.fx .qa-room.on .qa-side > :nth-child(3) { transition-delay: 2.9s; }
+html.fx .qa-room.on .qa-side > :nth-child(4) { transition-delay: 3.15s; }
+html.fx .qa-room.on .qa-side > * { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html.fx .qa-room .qa-card, html.fx .qa-room .qa-side > * { opacity: 1; transform: none; transition: none; }
+  html.fx .qa-room .qa-card { transform: rotate(-1.5deg); }
+}
 
 /* ── CONTACT ───────────────────────── */
 .contact { padding: var(--space-section) 0; border-top: 1px solid var(--color-line); }
