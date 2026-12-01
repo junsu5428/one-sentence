@@ -36,6 +36,7 @@ p { margin: 0; }
 }
 .sub { color: var(--color-sub); }
 .skip { position: absolute; left: -9999px; }
+.skip { min-height: 44px; display: inline-flex; align-items: center; }
 .skip:focus { left: var(--gutter); top: 8px; z-index: 50; background: var(--color-bg); padding: 8px 12px; }
 
 /* ── GNB ───────────────────────────── */
