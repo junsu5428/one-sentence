@@ -15,8 +15,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/MaruBuri-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="tokens.css?v=1202b">
-<link rel="stylesheet" href="style.css?v=1202b">
+<link rel="stylesheet" href="tokens.css?v=1202c">
+<link rel="stylesheet" href="style.css?v=1202c">
 <script>
   // 첫 화면 연출(질문 → 작업에서 다룬 말이 쏟아졌다가 → 한 문장만 남음) — 움직임 줄이기 꺼짐 · 주소에 #이 없을 때만
   (function () {
@@ -40,11 +40,10 @@
         <button class="sub-btn" type="button" aria-expanded="false" aria-controls="sub-work"><span class="sr">작업 목록 열기</span></button>
         <ul class="subnav" id="sub-work" aria-label="작업 목록">
           <li><a href="work-01.html"><b>01</b>단절</a></li>
-          <li><a href="work-02.html"><b>02</b>말타이포 포스터</a></li>
-          <li><a href="work-03.html"><b>03</b>뚝딱메이커</a></li>
-          <li><a href="work-04.html"><b>04</b>마눌루 — 치포 · 포페</a></li>
-          <li><a href="work-05.html"><b>05</b>롤렉스 × 코카콜라</a></li>
-          <li><a href="work-06.html"><b>06</b>뚝딱메이커 홍보 영상</a></li>
+          <li><a href="work-02.html"><b>02</b>뚝딱메이커 홍보 영상</a></li>
+          <li><a href="work-03.html"><b>03</b>마눌루 — 치포 · 포페</a></li>
+          <li><a href="work-04.html"><b>04</b>롤렉스 × 코카콜라</a></li>
+          <li><a href="work-05.html"><b>05</b>말타이포 포스터</a></li>
         </ul>
       </div>
       <a href="#services"><span>SERVICES</span></a>
@@ -71,15 +70,15 @@
         <span class="hero-note">상시 연락 가능</span>
       </div>
     </div>
-    <a class="hero-scroll" href="#work">작업 6건 보기 ↓</a>
+    <a class="hero-scroll" href="#work">작업 5건 보기 ↓</a>
   </section>
 
   <!-- WORK: 한 줄에 한 점씩 · 작업마다 벽 색(data-wall) -->
   <section class="section" id="work">
     <div class="wrap">
       <div class="section-head">
-        <span class="label">Work · 6</span>
-        <h2>여섯 작업, 저마다 한 문장과 한 색으로 묶었습니다.</h2>
+        <span class="label">Work · 5</span>
+        <h2>다섯 작업, 저마다 한 문장과 한 색으로 묶었습니다.</h2>
       </div>
 
       <div class="wall">
@@ -103,39 +102,22 @@
           </div>
         </a>
 
-        <a class="piece wide" href="work-02.html" id="w02" data-wall="2">
-          <div class="piece-frame series fan">
-            <img src="assets/w02_01.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 01 — 러시아어 문장을 크게 세운 회색 포스터">
-            <img src="assets/w02_02.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 02 — 왼쪽 위의 큰 X 한 글자">
-            <img src="assets/w02_03.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 03 — 검은 막대가 글자를 가린 1984 인용">
-            <img src="assets/w02_04.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 04 — '웃어서'만 굵고 크게">
-            <img src="assets/w02_05.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 05 — 한 줄만 오른쪽으로 비켜 놓은 문장">
-          </div>
-          <div class="caption">
-            <span class="no">02</span><h3>말타이포 포스터 다섯 장</h3>
-            <span class="meta">포스터 · 2026 · 2학기 SNS소셜미디어디자인실무응용 과제</span>
-            <p class="why">같은 판 · 같은 서체 안에서, 장마다 가장 크게 들려야 할 말 하나만 세웠습니다.</p>
-            <span class="go">자세히 보기 →</span>
-          </div>
-        </a>
-
-        <a class="piece" href="work-03.html" id="w03" data-wall="3">
+        <a class="piece" href="work-02.html" id="w02" data-wall="3">
           <div class="piece-frame">
-            <div class="stamped">
-              <img src="assets/w03_board.jpg" width="1600" height="900" loading="lazy"
-                alt="뚝딱메이커 버스 교구 소개 — 뚜껑을 열면 횡단보도 판과 캐릭터 블록이 들어 있고, '밀며 배우는 버스 놀이' '버스 안에 쏙! 수납 공간' '꺼내고 넣으며 정리 습관' '캐릭터와 함께하는 역할놀이'">
-              <img class="stamp" src="assets/w03_logo.png" width="400" height="400" loading="lazy" alt="">
-            </div>
+            <video class="vid" muted loop playsinline preload="metadata" width="1280" height="720"
+              poster="assets/w06_still_bus.jpg"
+              data-wide="assets/video/ttuk_16x9.mp4" data-tall="assets/video/ttuk_4x5.mp4"
+              aria-label="뚝딱메이커 30초 홍보 영상 미리보기 (소리 없음)"></video>
           </div>
           <div class="caption">
-            <span class="no">03</span><h3>뚝딱메이커 — 몸으로 익히는 교통안전</h3>
-            <span class="meta">브랜드 · 캐릭터 · 교구 · 굿즈 · 인스타 피드 · 2026 · 1학기 SNS소셜미디어실무기초 · 웹디자인실무기초 과제</span>
-            <p class="why">영유아 교통안전 장난감 브랜드. 교구 · 굿즈 · 피드에 흩어진 말을 "말로 주입하는 안전이 아니라, 몸으로 익히는 안전" 한 문장으로 묶었습니다.</p>
+            <span class="no">02</span><h3>뚝딱메이커 — 30초 홍보 영상</h3>
+            <span class="meta">짧은 홍보 영상 · 브랜드 · 캐릭터 · 30초 · 4:5 / 16:9 · 2026 · 1학기 SNS소셜미디어실무기초 · 웹디자인실무기초 과제</span>
+            <p class="why">영유아 교통안전 장난감 브랜드. 교구 · 굿즈 · 피드에 흩어진 말을 소리 없이 자막 한 줄씩으로 잇고, 마지막엔 "말로 주입하는 안전이 아니라, 몸으로 익히는 안전" 한 문장만 남겼습니다.</p>
             <span class="go">자세히 보기 →</span>
           </div>
         </a>
 
-        <a class="piece wide" href="work-04.html" id="w04" data-wall="2">
+        <a class="piece wide" href="work-03.html" id="w03" data-wall="2">
           <div class="piece-frame">
             <div class="sheet" role="img" aria-label="마눌루 이모티콘 10종 — 앞발 들기, 꼬리 끝에 발 모으기, 턱 괴고 쉬기, 빼꼼, 찰싹, 발라당, 뒷모습, 에휴, 뭐지, 뭘봐">
               <img style="--i:0" src="assets/w04_01.png" width="520" height="468" loading="lazy" alt="">
@@ -151,37 +133,38 @@
             </div>
           </div>
           <div class="caption">
-            <span class="no">04</span><h3>마눌루 — 치포 · 포페</h3>
+            <span class="no">03</span><h3>마눌루 — 치포 · 포페</h3>
             <span class="meta">캐릭터 · 이모티콘 10종 · 굿즈 콘셉트 · 2026 · 2학기 디자인포트폴리오운용 과제</span>
             <p class="why">마눌고양이 두 마리 캐릭터. 표정 열 가지가 흩어지지 않도록 "늘 활짝 웃지 않아도 괜찮습니다" 한 문장과 오렌지브라운 한 색으로 묶었습니다.</p>
             <span class="go">자세히 보기 →</span>
           </div>
         </a>
 
-        <a class="piece" href="work-05.html" id="w05" data-wall="1">
+        <a class="piece" href="work-04.html" id="w04" data-wall="1">
           <div class="piece-frame">
             <img src="assets/w05_store.jpg" width="1600" height="900" loading="lazy"
               alt="백화점 매장의 진열대. 위 간판 'ROLEX with Coca-Cola · 함께하는 순간, 특별한 한 모금', 아래 ORIGINAL 빨강 · LIME 초록 · ZERO SUGAR 검정 캔">
           </div>
           <div class="caption">
-            <span class="no">05</span><h3>롤렉스 × 코카콜라 — 가상 콜라보 패키지</h3>
+            <span class="no">04</span><h3>롤렉스 × 코카콜라 — 가상 콜라보 패키지</h3>
             <span class="meta">패키지 · POP · 2026 · 2학기 패키지팝디자인실무응용 과제 · 실제 브랜드와 관계없음</span>
             <p class="why">시계와 콜라, 말이 다른 두 브랜드를 "함께하는 순간, 특별한 한 모금" 한 줄과 캔 세 가지 색으로 한 진열대에 세웠습니다.</p>
             <span class="go">자세히 보기 →</span>
           </div>
         </a>
 
-        <a class="piece" href="work-06.html" id="w06" data-wall="3">
-          <div class="piece-frame">
-            <video class="vid" muted loop playsinline preload="metadata" width="1280" height="720"
-              poster="assets/w06_still_bus.jpg"
-              data-wide="assets/video/ttuk_16x9.mp4" data-tall="assets/video/ttuk_4x5.mp4"
-              aria-label="뚝딱메이커 30초 홍보 영상 미리보기 (소리 없음)"></video>
+        <a class="piece wide" href="work-05.html" id="w05" data-wall="2">
+          <div class="piece-frame series fan">
+            <img src="assets/w02_01.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 01 — 러시아어 문장을 크게 세운 회색 포스터">
+            <img src="assets/w02_02.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 02 — 왼쪽 위의 큰 X 한 글자">
+            <img src="assets/w02_03.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 03 — 검은 막대가 글자를 가린 1984 인용">
+            <img src="assets/w02_04.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 04 — '웃어서'만 굵고 크게">
+            <img src="assets/w02_05.jpg" width="1080" height="1350" loading="lazy" alt="말타이포 포스터 05 — 한 줄만 오른쪽으로 비켜 놓은 문장">
           </div>
           <div class="caption">
-            <span class="no">06</span><h3>뚝딱메이커 30초 홍보 영상</h3>
-            <span class="meta">짧은 홍보 영상 · 30초 · 4:5 / 16:9 · 소리 없이 자막만 · 2026 · 03의 이어진 작업</span>
-            <p class="why">피드에서 소리 없이 넘겨 봐도 읽히도록, 장면마다 짧은 말 하나만 띄우고 마지막에 브랜드 한 문장을 남겼습니다.</p>
+            <span class="no">05</span><h3>말타이포 포스터 다섯 장</h3>
+            <span class="meta">포스터 · 2026 · 2학기 SNS소셜미디어디자인실무응용 과제</span>
+            <p class="why">같은 판 · 같은 서체 안에서, 장마다 가장 크게 들려야 할 말 하나만 세웠습니다.</p>
             <span class="go">자세히 보기 →</span>
           </div>
         </a>
@@ -211,7 +194,7 @@
           <h3>포스터</h3>
           <p>전시 · 행사 · 매장 포스터 한 장. 가장 크게 들려야 할 한 문장을 먼저 정하고, 그 문장으로 화면을 세웁니다.</p>
           <span class="get">인쇄용 · 게시용 파일</span>
-          <a class="ex" href="work-02.html">예: 02 말타이포 포스터 보기 →</a>
+          <a class="ex" href="work-05.html">예: 05 말타이포 포스터 보기 →</a>
         </div>
         <div class="service p-char" style="--i:2">
           <span class="no">03</span>
@@ -219,8 +202,8 @@
           <h3>캐릭터 · 패키지</h3>
           <p>브랜드의 말을 대신해 줄 캐릭터와, 매대에서 한눈에 읽히는 패키지 · POP.</p>
           <span class="get">캐릭터 시트 · 이모티콘 · 패키지 · POP</span>
-          <a class="ex" href="work-04.html">예: 04 마눌루 보기 →</a>
-          <a class="ex" href="work-05.html">예: 05 롤렉스 × 코카콜라 보기 →</a>
+          <a class="ex" href="work-03.html">예: 03 마눌루 보기 →</a>
+          <a class="ex" href="work-04.html">예: 04 롤렉스 × 코카콜라 보기 →</a>
         </div>
         <div class="service p-film" style="--i:3">
           <span class="no">04</span>
@@ -228,7 +211,7 @@
           <h3>짧은 홍보 영상</h3>
           <p>포스터 · 카드와 함께 올릴 30초 안팎의 영상. 소리 없이 봐도 자막으로 읽히게 만듭니다.</p>
           <span class="get">폰 4:5 · 가로 16:9</span>
-          <a class="ex" href="work-06.html">예: 06 뚝딱메이커 영상 보기 →</a>
+          <a class="ex" href="work-02.html">예: 02 뚝딱메이커 영상 보기 →</a>
         </div>
       </div>
     </div>
@@ -346,6 +329,6 @@
   </div>
 </footer>
 
-<script src="main.js?v=1202b"></script>
+<script src="main.js?v=1202c"></script>
 </body>
 </html>

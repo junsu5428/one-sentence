@@ -672,7 +672,7 @@ html.fx .service.on:hover, .service:hover {
 .hero-jobs .j-film { background: color-mix(in srgb, var(--color-wall-3) 62%, var(--color-bg)); color: var(--color-ink); }
 .hero-jobs + .hero-act { margin-top: 22px; }
 
-/* ═══ 15주 전 교수님 피드백 반영 (2026-12-02) ═══ */
+/* ═══ 15주 전 교수님 피드백 반영 (2026-12-01) ═══ */
 
 /* 화면 읽기 프로그램용 글자 (눈에는 안 보임) */
 .nb { white-space: nowrap; }
